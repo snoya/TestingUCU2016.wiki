@@ -14,7 +14,7 @@ Los test unitarios son
 * testVerificarTitulo: Verifica el titulo del primer producto.
 * testVerificarTituloAlAcceder: Verifica el titulo del producto al acceder a su pagina.
 
-Conclusiones:
+### Conclusiones:
 
 En primer lugar me pareció muy interesante esta tarea y la materia en general. En la actualidad trabajo como Analista Business Intelligence y trabajo básicamente mucho con clientes, SQL, medir la performance del negocio en indicadores, construir interfaces de visualización de datos, etc. Menciono esto porque no conocía las herramientas y si no hubiera cursado la materia no las hubiera conocido ni por experiencia profesional. Todos los conocimientos aprendidos en esta unidad como automatización del testing de interfaces web los puedo extrapolar a mi trabajo para testear los dashboard y para mi es muy valioso. 
 
